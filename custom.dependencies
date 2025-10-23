@@ -1,0 +1,27 @@
+[
+  {
+    "repository": "AOSP-for-vili/android_kernel_xiaomi_sm8350",
+    "target_path": "kernel/xiaomi/sm8350",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "davidferguss/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "pixel17"
+  },
+  {
+    "repository": "davidferguss/proprietary_vendor_xiaomi_sm8350-common",
+    "target_path": "vendor/xiaomi/sm8350-common",
+    "branch": "pixel17"
+  },
+  {
+    "repository": "davidferguss/proprietary_vendor_sony_dolby",
+    "target_path": "vendor/sony/dolby",
+    "branch": "pixel17"
+  },
+  {
+    "repository": "AOSP-for-vili/android_packages_apps_LunarisDolby",
+    "target_path": "packages/apps/LunarisDolby",
+    "branch": "17"
+  }
+]
