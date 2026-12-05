@@ -1,0 +1,2 @@
+# Fingerprint: ro.vendor.fingerprint.* / persist.vendor.fingerprint.* from vendor.prop
+set_prop(vendor_init, vendor_fp_prop)
